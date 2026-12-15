@@ -119,7 +119,7 @@ We publish what we measure, including the weak spots. Each note has a write-up o
 
 - **[Real-world data operations](https://github.com/origin-data-lab/real-world-data-operations)**: the lifecycle of one multimodal capture session, from task spec to delivery
 - **[Privacy processing demo](https://github.com/origin-data-lab/privacy-processing-demo)**: face anonymization with human verification
-- **[Dhaka street and traffic video](https://huggingface.co/datasets/origindatalab/bangladesh-urban-traffic-free-sample-v2)**: real mixed traffic from Bangladesh, anonymized
+- **[Dhaka street and traffic video](https://huggingface.co/datasets/origin-data-lab/bangladesh-urban-traffic-free-sample-v2)**: real mixed traffic from Bangladesh, anonymized
 
 ## How a project runs
 
